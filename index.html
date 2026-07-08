@@ -1,0 +1,2154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RBT WAALE SIR – Premium Mathematics platform for Class 11 & 12 students. Study materials, formula sheets, mock tests, and solutions for Air Force, Navy, NDA, CUET & Olympiad Mathematics." />
+  <meta name="keywords" content="RBT WAALE SIR, Class 11 Maths, Class 12 Maths, Mathematics notes, sample papers, mock test, NDA Maths, CUET Maths, Air Force Maths, Navy Maths, Olympiad Maths" />
+  <meta property="og:title" content="RBT WAALE SIR – Mathematics Specialist" />
+  <meta property="og:description" content="Premium Mathematics platform for Class 11 & 12 students." />
+  <title>RBT WAALE SIR – Mathematics Specialist</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Extended CSS -->
+  <link rel="stylesheet" href="css/extended.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scrollProgress" style="position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, #1a73e8, #e67e00); width: 0%; z-index: 2000; transition: width 0.1s ease;"></div>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-logo">
+      <div class="preloader-icon">
+        <i class="fas fa-graduation-cap"></i>
+      </div>
+      <div class="preloader-name">RBT WAALE <span>SIR</span></div>
+    </div>
+    <div class="preloader-bar">
+      <div class="preloader-fill"></div>
+    </div>
+    <div class="preloader-tagline">Preparing your path to excellence in Mathematics...</div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-brand">
+        <div class="brand-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">RBT WAALE SIR</span>
+          <span class="brand-tagline">Mathematics Specialist</span>
+        </div>
+      </a>
+
+      <div class="nav-search" id="navSearch">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Search notes, papers, topics..." />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#study-material" class="nav-link" data-section="study-material">Study Material</a></li>
+        <li><a href="#papers" class="nav-link" data-section="papers">Papers</a></li>
+        <li><a href="#mock-tests" class="nav-link" data-section="mock-tests">Mock Tests</a></li>
+        <li><a href="#downloads" class="nav-link" data-section="downloads">Downloads</a></li>
+        <li><a href="#books" class="nav-link" data-section="books">Books</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+      <div class="mobile-search">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search..." id="mobileSearch" />
+      </div>
+      <a href="#home" class="mobile-nav-link">🏠 Home</a>
+      <a href="#study-material" class="mobile-nav-link">📚 Study Material</a>
+      <a href="#papers" class="mobile-nav-link">📄 Papers</a>
+      <a href="#mock-tests" class="mobile-nav-link">🎯 Mock Tests</a>
+      <a href="#downloads" class="mobile-nav-link">📥 Downloads</a>
+      <a href="#books" class="mobile-nav-link">📖 Books</a>
+      <a href="#about" class="mobile-nav-link">👨🏫 About</a>
+      <a href="#contact" class="mobile-nav-link">📞 Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge animate-fadeInDown">
+        <i class="fas fa-star"></i> Trusted by 10,000+ Students
+      </div>
+      <h1 class="hero-title animate-fadeInUp">
+        Welcome to<br />
+        <span class="gradient-text">RBT WAALE SIR</span>
+      </h1>
+      <p class="hero-subtitle animate-fadeInUp delay-1">
+        Your ultimate destination for Class 11 & 12 Mathematics study materials, formulas,<br class="hide-mobile" />
+        mock tests, sample papers & expert guidance for board & competitive exams.
+      </p>
+      <div class="hero-tags animate-fadeInUp delay-2">
+        <span class="tag"><i class="fas fa-fighter-jet"></i> Air Force Maths</span>
+        <span class="tag"><i class="fas fa-anchor"></i> Navy Maths</span>
+        <span class="tag"><i class="fas fa-shield-alt"></i> NDA Maths</span>
+        <span class="tag"><i class="fas fa-university"></i> CUET Maths</span>
+        <span class="tag"><i class="fas fa-trophy"></i> Olympiad Maths</span>
+      </div>
+      <div class="hero-cta animate-fadeInUp delay-3">
+        <a href="#study-material" class="btn btn-primary">
+          <i class="fas fa-book-open"></i> Explore Materials
+        </a>
+        <a href="#mock-tests" class="btn btn-outline">
+          <i class="fas fa-play-circle"></i> Take Mock Test
+        </a>
+      </div>
+
+      <div class="hero-stats animate-fadeInUp delay-4">
+        <div class="stat">
+          <span class="stat-number" data-target="500">0</span><span>+</span>
+          <span class="stat-label">Study Notes</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="200">0</span><span>+</span>
+          <span class="stat-label">Sample Papers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="10000">0</span><span>+</span>
+          <span class="stat-label">Students</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="98">0</span><span>%</span>
+          <span class="stat-label">Success Rate</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ANNOUNCEMENT TICKER ===== -->
+  <div class="ticker-wrapper">
+    <div class="ticker-label"><i class="fas fa-bullhorn"></i> Updates</div>
+    <div class="ticker-content">
+      <div class="ticker-track" id="ticker">
+        <span>🎉 New Class 12 Calculus (Chapter 5) concept notes uploaded!</span>
+        <span>📢 NDA Mock Test Series starting July 15 – Register Now!</span>
+        <span>✅ CUET 2025 Sample Papers with solutions now available</span>
+        <span>🔥 Air Force X Group Practice Set 7 released</span>
+        <span>📚 Class 11 Sets & Relations notes (All chapters) uploaded</span>
+        <span>🏆 Olympiad Prep Pack 2025 available for download</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FEATURES STRIP ===== -->
+  <section class="features-strip">
+    <div class="container">
+      <div class="features-strip-grid">
+        <div class="feature-strip-card" data-color="#1a73e8">
+          <div class="feature-strip-icon" style="background: linear-gradient(135deg, #1a73e8, #4285f4)">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <h4 class="feature-strip-title">High Quality PDFs</h4>
+          <p class="feature-strip-desc">Curated formulas & chapter notes prepared directly by RBT WAALE SIR.</p>
+        </div>
+        <div class="feature-strip-card" data-color="#e67e00">
+          <div class="feature-strip-icon" style="background: linear-gradient(135deg, #e67e00, #ff9800)">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h4 class="feature-strip-title">Interactive Mock Tests</h4>
+          <p class="feature-strip-desc">Practice for competitive exams like NDA, Airforce & Navy with real timers.</p>
+        </div>
+        <div class="feature-strip-card" data-color="#8b5cf6">
+          <div class="feature-strip-icon" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9)">
+            <i class="fas fa-video"></i>
+          </div>
+          <h4 class="feature-strip-title">Video Explanations</h4>
+          <p class="feature-strip-desc">Step-by-step video lectures for complex mathematics concepts & equations.</p>
+        </div>
+        <div class="feature-strip-card" data-color="#34a853">
+          <div class="feature-strip-icon" style="background: linear-gradient(135deg, #34a853, #22c55e)">
+            <i class="fas fa-users"></i>
+          </div>
+          <h4 class="feature-strip-title">Mentorship & Support</h4>
+          <p class="feature-strip-desc">Active WhatsApp & Telegram groups with thousands of fellow aspirants.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COUNTDOWN TIMER BANNER ===== -->
+  <section class="section" style="padding: 40px 0; background: linear-gradient(135deg, #1a73e8, #0d3f7f); color: white; text-align: center; position: relative; overflow: hidden;">
+    <div class="hero-orb orb-1" style="width: 250px; height: 250px; background: rgba(230,126,0,0.3); top:-50px; left:-50px; animation: none; filter: blur(50px);"></div>
+    <div class="container" style="position: relative; z-index: 2;">
+      <h3 style="font-family:\'Outfit\',sans-serif; font-size:1.4rem; font-weight:800; margin-bottom:0.5rem; text-transform:uppercase; letter-spacing:0.05em;"><i class="fas fa-clock"></i> Upcoming NDA & NA Exam Countdown</h3>
+      <p style="font-size:0.9rem; opacity:0.85; margin-bottom:1.5rem;">Gear up! Target date: 14th September 2025. Days are running out!</p>
+      <div id="countdownTimer" style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+        <div style="background: rgba(255,255,255,0.15); backdrop-filter: blur(8px); border-radius: var(--radius-md); padding: 0.75rem 1.5rem; min-width: 80px;">
+          <span id="cd-days" style="font-size: 2rem; font-weight: 800; display: block; font-family:\'Outfit\',sans-serif;">00</span>
+          <span style="font-size: 0.7rem; text-transform: uppercase; opacity: 0.75;">Days</span>
+        </div>
+        <div style="background: rgba(255,255,255,0.15); backdrop-filter: blur(8px); border-radius: var(--radius-md); padding: 0.75rem 1.5rem; min-width: 80px;">
+          <span id="cd-hours" style="font-size: 2rem; font-weight: 800; display: block; font-family:\'Outfit\',sans-serif;">00</span>
+          <span style="font-size: 0.7rem; text-transform: uppercase; opacity: 0.75;">Hours</span>
+        </div>
+        <div style="background: rgba(255,255,255,0.15); backdrop-filter: blur(8px); border-radius: var(--radius-md); padding: 0.75rem 1.5rem; min-width: 80px;">
+          <span id="cd-mins" style="font-size: 2rem; font-weight: 800; display: block; font-family:\'Outfit\',sans-serif;">00</span>
+          <span style="font-size: 0.7rem; text-transform: uppercase; opacity: 0.75;">Mins</span>
+        </div>
+        <div style="background: rgba(255,255,255,0.15); backdrop-filter: blur(8px); border-radius: var(--radius-md); padding: 0.75rem 1.5rem; min-width: 80px;">
+          <span id="cd-secs" style="font-size: 2rem; font-weight: 800; display: block; font-family:\'Outfit\',sans-serif;">00</span>
+          <span style="font-size: 0.7rem; text-transform: uppercase; opacity: 0.75;">Secs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STUDY MATERIAL SECTION ===== -->
+  <section class="section" id="study-material">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">📚 Study Material</div>
+        <h2 class="section-title">Chapter-Wise Mathematics Notes</h2>
+        <p class="section-subtitle">Comprehensive NCERT study material and solved revision notes for Class 11 & 12</p>
+      </div>
+
+      <!-- Class Tabs -->
+      <div class="tab-wrapper">
+        <div class="tab-group" id="classTabs">
+          <button class="tab-btn" data-tab="class6">Class VI Math</button>
+          <button class="tab-btn" data-tab="class7">Class VII Math</button>
+          <button class="tab-btn" data-tab="class8">Class VIII Math</button>
+          <button class="tab-btn" data-tab="class9">Class IX Math</button>
+          <button class="tab-btn" data-tab="class10">Class X Math</button>
+          <button class="tab-btn active" data-tab="class11">Class XI Math</button>
+          <button class="tab-btn" data-tab="class12">Class XII Math</button>
+        </div>
+      </div>
+
+      <!-- Class 6 Content -->
+      <div class="tab-content" id="class6">
+        <div class="subject-grid" style="grid-template-columns: 1fr;">
+          <div class="subject-card" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+            <div class="subject-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <h3 class="subject-name">Class VI Mathematics Syllabus Chapters</h3>
+            <div class="chapter-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.75rem;">
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 1</span>
+                <span class="chapter-name">Patterns in Mathematics</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 2</span>
+                <span class="chapter-name">Lines & Angles</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 3</span>
+                <span class="chapter-name">Number Play</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 4</span>
+                <span class="chapter-name">Data Handling & Presentation</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 5</span>
+                <span class="chapter-name">Prime Time</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 6</span>
+                <span class="chapter-name">Perimeter & Area</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 7</span>
+                <span class="chapter-name">Fractions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 8</span>
+                <span class="chapter-name">Playing with Constructions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 9</span>
+                <span class="chapter-name">Symmetry</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 10</span>
+                <span class="chapter-name">The Other Side of Zero</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+            </div>
+            <a href="#downloads" class="subject-view-all" style="margin-top: 1.5rem;">View All Class VI Mathematics Resources <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class 7 Content -->
+      <div class="tab-content" id="class7">
+        <div class="subject-grid" style="grid-template-columns: 1fr;">
+          <div class="subject-card" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+            <div class="subject-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <h3 class="subject-name">Class VII Mathematics Syllabus Chapters</h3>
+            <div class="chapter-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.75rem;">
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 1</span>
+                <span class="chapter-name">Large Numbers Around Us</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 2</span>
+                <span class="chapter-name">Arithmetic Expressions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 3</span>
+                <span class="chapter-name">A Peek Beyond the Point</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 4</span>
+                <span class="chapter-name">Expressions using Letter-Numbers</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 5</span>
+                <span class="chapter-name">Parallel & Intersecting Lines</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 6</span>
+                <span class="chapter-name">Number Play</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 7</span>
+                <span class="chapter-name">A Tale of Three Intersecting Lines</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 8</span>
+                <span class="chapter-name">Working with Fractions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 9</span>
+                <span class="chapter-name">Geometric Twins</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 10</span>
+                <span class="chapter-name">Operations with Integers</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 11</span>
+                <span class="chapter-name">Finding Common Ground</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 12</span>
+                <span class="chapter-name">Another Peek Beyond the Point</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 13</span>
+                <span class="chapter-name">Connecting the Dots</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 14</span>
+                <span class="chapter-name">Constructions and Tilings</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 15</span>
+                <span class="chapter-name">Finding the Unknown</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+            </div>
+            <a href="#downloads" class="subject-view-all" style="margin-top: 1.5rem;">View All Class VII Mathematics Resources <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class 8 Content -->
+      <div class="tab-content" id="class8">
+        <div class="subject-grid" style="grid-template-columns: 1fr;">
+          <div class="subject-card" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+            <div class="subject-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <h3 class="subject-name">Class VIII Mathematics Syllabus Chapters</h3>
+            <div class="chapter-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.75rem;">
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 1</span>
+                <span class="chapter-name">Rational Numbers</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 2</span>
+                <span class="chapter-name">Linear Equations in One Var.</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 3</span>
+                <span class="chapter-name">Understanding Quadrilaterals</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 4</span>
+                <span class="chapter-name">Data Handling</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 5</span>
+                <span class="chapter-name">Square and Square Roots</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 6</span>
+                <span class="chapter-name">Cube and Cube Roots</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 7</span>
+                <span class="chapter-name">Comparing Quantities</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 8</span>
+                <span class="chapter-name">Algebraic Expressions & Identities</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 9</span>
+                <span class="chapter-name">Mensuration</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 10</span>
+                <span class="chapter-name">Exponents and Powers</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 11</span>
+                <span class="chapter-name">Direct & Inverse Proportions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 12</span>
+                <span class="chapter-name">Factorisation</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 13</span>
+                <span class="chapter-name">Introduction to Graphs</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+            </div>
+            <a href="#downloads" class="subject-view-all" style="margin-top: 1.5rem;">View All Class VIII Mathematics Resources <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class 9 Content -->
+      <div class="tab-content" id="class9">
+        <div class="subject-grid" style="grid-template-columns: 1fr;">
+          <div class="subject-card" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+            <div class="subject-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <h3 class="subject-name">Class IX Mathematics Syllabus Chapters</h3>
+            <div class="chapter-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.75rem;">
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 1</span>
+                <span class="chapter-name">Number Systems</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 2</span>
+                <span class="chapter-name">Polynomials</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 3</span>
+                <span class="chapter-name">Coordinate Geometry</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 4</span>
+                <span class="chapter-name">Linear Equations in Two Var.</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 5</span>
+                <span class="chapter-name">Introduction to Euclid's Geometry</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 6</span>
+                <span class="chapter-name">Lines and Angles</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 7</span>
+                <span class="chapter-name">Triangles</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 8</span>
+                <span class="chapter-name">Quadrilaterals</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+            </div>
+            <a href="#downloads" class="subject-view-all" style="margin-top: 1.5rem;">View All Class IX Mathematics Resources <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class 10 Content -->
+      <div class="tab-content" id="class10">
+        <div class="subject-grid" style="grid-template-columns: 1fr;">
+          <div class="subject-card" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+            <div class="subject-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <h3 class="subject-name">Class X Mathematics Syllabus Chapters</h3>
+            <div class="chapter-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.75rem;">
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 1</span>
+                <span class="chapter-name">Real Numbers</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 2</span>
+                <span class="chapter-name">Polynomials</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 3</span>
+                <span class="chapter-name">Pair of Linear Eq. in Two Var.</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 4</span>
+                <span class="chapter-name">Quadratic Equations</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 5</span>
+                <span class="chapter-name">Arithmetic Progressions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 6</span>
+                <span class="chapter-name">Triangles</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 7</span>
+                <span class="chapter-name">Coordinate Geometry</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 8</span>
+                <span class="chapter-name">Introduction to Trigonometry</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 9</span>
+                <span class="chapter-name">Some Applications of Trig.</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 10</span>
+                <span class="chapter-name">Circles</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 11</span>
+                <span class="chapter-name">Areas Related to Circles</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 12</span>
+                <span class="chapter-name">Surface Areas & Volumes</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 13</span>
+                <span class="chapter-name">Statistics</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 14</span>
+                <span class="chapter-name">Probability</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+            </div>
+            <a href="#downloads" class="subject-view-all" style="margin-top: 1.5rem;">View All Class X Mathematics Resources <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class 11 Content -->
+      <div class="tab-content active" id="class11">
+        <div class="subject-grid" style="grid-template-columns: 1fr;">
+          <div class="subject-card" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+            <div class="subject-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <h3 class="subject-name">Class 11 Mathematics Syllabus Chapters</h3>
+            <div class="chapter-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.75rem;">
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 1</span>
+                <span class="chapter-name">Sets</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 2</span>
+                <span class="chapter-name">Relations & Functions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 3</span>
+                <span class="chapter-name">Trigonometric Functions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 4</span>
+                <span class="chapter-name">Complex Numbers & Quadratic Eq.</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 5</span>
+                <span class="chapter-name">Linear Inequalities</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 6</span>
+                <span class="chapter-name">Permutations & Combinations</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 7</span>
+                <span class="chapter-name">Binomial Theorem</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 8</span>
+                <span class="chapter-name">Sequences & Series</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 9</span>
+                <span class="chapter-name">Straight Lines</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 10</span>
+                <span class="chapter-name">Conic Sections</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 11</span>
+                <span class="chapter-name">Three Dimensional Geometry</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 12</span>
+                <span class="chapter-name">Limits & Derivatives</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 13</span>
+                <span class="chapter-name">Statistics</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 14</span>
+                <span class="chapter-name">Probability</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+            </div>
+            <a href="#downloads" class="subject-view-all" style="margin-top: 1.5rem;">View All Mathematics Resources <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class 12 Content -->
+      <div class="tab-content" id="class12">
+        <div class="subject-grid" style="grid-template-columns: 1fr;">
+          <div class="subject-card" data-aos="fade-up" style="max-width: 800px; margin: 0 auto;">
+            <div class="subject-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <h3 class="subject-name">Class 12 Mathematics Syllabus Chapters</h3>
+            <div class="chapter-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.75rem;">
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 1</span>
+                <span class="chapter-name">Relations & Functions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 2</span>
+                <span class="chapter-name">Inverse Trigonometric Functions</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 3</span>
+                <span class="chapter-name">Matrices</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 4</span>
+                <span class="chapter-name">Determinants</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 5</span>
+                <span class="chapter-name">Continuity & Differentiability</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 6</span>
+                <span class="chapter-name">Application of Derivatives</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 7</span>
+                <span class="chapter-name">Integrals</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 8</span>
+                <span class="chapter-name">Application of Integrals</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 9</span>
+                <span class="chapter-name">Differential Equations</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 10</span>
+                <span class="chapter-name">Vector Algebra</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 11</span>
+                <span class="chapter-name">Three Dimensional Geometry</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 12</span>
+                <span class="chapter-name">Linear Programming</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+              <div class="chapter-item">
+                <span class="chapter-num">Ch 13</span>
+                <span class="chapter-name">Probability</span>
+                <div class="chapter-actions">
+                  <button class="btn-icon" title="View Notes"><i class="fas fa-eye"></i></button>
+                  <button class="btn-icon" title="Download PDF"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+            </div>
+            <a href="#downloads" class="subject-view-all" style="margin-top: 1.5rem;">View All Mathematics Resources <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PAPERS & SOLUTIONS SECTION ===== -->
+  <section class="section section-alt" id="papers">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">📄 Papers & Solutions</div>
+        <h2 class="section-title">Mathematics Sample Papers, Solutions & Test Papers</h2>
+        <p class="section-subtitle">Board mathematics sample papers, previous year papers, MT/PT test papers with detailed step-by-step solutions</p>
+      </div>
+
+      <div class="papers-grid">
+        <!-- Sample Papers -->
+        <div class="paper-category-card" data-aos="fade-up">
+          <div class="paper-cat-header" style="background: linear-gradient(135deg, #1a73e8, #0052cc)">
+            <i class="fas fa-file-alt"></i>
+            <h3>Maths Sample Papers</h3>
+            <span class="paper-count">10+ Papers</span>
+          </div>
+          <div class="paper-list">
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">📄</span>
+                <div>
+                  <strong>Mathematics SP 2024-25</strong>
+                  <small>Class 12 · CBSE · 80 Marks</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">📄</span>
+                <div>
+                  <strong>Mathematics SP 2023-24</strong>
+                  <small>Class 12 · CBSE · 80 Marks</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">📄</span>
+                <div>
+                  <strong>Mathematics SP 2024-25</strong>
+                  <small>Class 11 · School Pattern · 80 Marks</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+          </div>
+          <a href="#downloads" class="paper-view-all-btn">View All Mathematics Papers <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Solutions -->
+        <div class="paper-category-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="paper-cat-header" style="background: linear-gradient(135deg, #e67e00, #ff6f00)">
+            <i class="fas fa-check-circle"></i>
+            <h3>Mathematics Solutions</h3>
+            <span class="paper-count">100+ Solved Examples</span>
+          </div>
+          <div class="paper-list">
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">✅</span>
+                <div>
+                  <strong>Maths Board 2024 Solution</strong>
+                  <small>Class 12 · Detailed · Step-by-step</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">✅</span>
+                <div>
+                  <strong>Maths Board 2023 Solution</strong>
+                  <small>Class 12 · Detailed · Step-by-step</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">✅</span>
+                <div>
+                  <strong>NCERT Exemplar Maths Solutions</strong>
+                  <small>Class 11 & 12 · Chapter-wise</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+          </div>
+          <a href="#downloads" class="paper-view-all-btn">View All Mathematics Solutions <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- MT/PT Papers -->
+        <div class="paper-category-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="paper-cat-header" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9)">
+            <i class="fas fa-clipboard-list"></i>
+            <h3>Maths MT / PT Test Papers</h3>
+            <span class="paper-count">30+ Tests</span>
+          </div>
+          <div class="paper-list">
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">📝</span>
+                <div>
+                  <strong>Maths Monthly Test – Calculus</strong>
+                  <small>Class 12 · 40 Marks · 90 Mins</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">📝</span>
+                <div>
+                  <strong>Mathematics Periodic Test 1</strong>
+                  <small>Class 11 · Sets & Relations · 50 Marks</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+            <div class="paper-item">
+              <div class="paper-info">
+                <span class="paper-icon">📝</span>
+                <div>
+                  <strong>Maths Periodic Test 2</strong>
+                  <small>Class 12 · Full Algebra · 50 Marks</small>
+                </div>
+              </div>
+              <div class="paper-btns">
+                <button class="btn-pill btn-view">View</button>
+                <button class="btn-pill btn-download"><i class="fas fa-download"></i></button>
+              </div>
+            </div>
+          </div>
+          <a href="#downloads" class="paper-view-all-btn">View All Mathematics Test Papers <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MOCK TESTS SECTION ===== -->
+  <section class="section" id="mock-tests">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">🎯 Mock Tests</div>
+        <h2 class="section-title">Mathematics Mock Test Series</h2>
+        <p class="section-subtitle">Test your concepts with real exam-pattern online mock tests for top competitive exams</p>
+      </div>
+
+      <div class="mock-grid">
+        <!-- Air Force -->
+        <div class="mock-card" data-aos="zoom-in">
+          <div class="mock-card-bg" style="--color-1: #1565c0; --color-2: #0d47a1"></div>
+          <div class="mock-emblem">
+            <i class="fas fa-fighter-jet"></i>
+          </div>
+          <h3 class="mock-title">Air Force Group X</h3>
+          <p class="mock-subtitle">Agniveer Mathematics</p>
+          <ul class="mock-features">
+            <li><i class="fas fa-check"></i> 50+ Maths Practice Sets</li>
+            <li><i class="fas fa-check"></i> Technical Maths Focus</li>
+            <li><i class="fas fa-check"></i> Detailed Explanations</li>
+            <li><i class="fas fa-check"></i> Live Timer Simulator</li>
+          </ul>
+          <a href="#" class="mock-btn" id="airforce-mock-btn">
+            Start Mock Test <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+
+        <!-- Navy -->
+        <div class="mock-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="mock-card-bg" style="--color-1: #0277bd; --color-2: #01579b"></div>
+          <div class="mock-emblem">
+            <i class="fas fa-anchor"></i>
+          </div>
+          <h3 class="mock-title">Navy SSR / AA</h3>
+          <p class="mock-subtitle">Agniveer Mathematics</p>
+          <ul class="mock-features">
+            <li><i class="fas fa-check"></i> 40+ Maths Practice Sets</li>
+            <li><i class="fas fa-check"></i> NCERT-based Questions</li>
+            <li><i class="fas fa-check"></i> Bilingual (Hindi & Eng)</li>
+            <li><i class="fas fa-check"></i> Topic-wise Mock Drills</li>
+          </ul>
+          <a href="#" class="mock-btn" id="navy-mock-btn">
+            Start Mock Test <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+
+        <!-- NDA -->
+        <div class="mock-card featured" data-aos="zoom-in" data-aos-delay="200">
+          <div class="mock-badge-featured">🔥 Most Popular</div>
+          <div class="mock-card-bg" style="--color-1: #e65100; --color-2: #bf360c"></div>
+          <div class="mock-emblem">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3 class="mock-title">NDA & NA</h3>
+          <p class="mock-subtitle">National Defence Academy Maths</p>
+          <ul class="mock-features">
+            <li><i class="fas fa-check"></i> 60+ Mathematics Tests</li>
+            <li><i class="fas fa-check"></i> Complete 120-Q Exam Sets</li>
+            <li><i class="fas fa-check"></i> Trigonometry & Calculus focus</li>
+            <li><i class="fas fa-check"></i> Cut-off Rank Predictor</li>
+          </ul>
+          <a href="#" class="mock-btn" id="nda-mock-btn">
+            Start Mock Test <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+
+        <!-- CUET -->
+        <div class="mock-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="mock-card-bg" style="--color-1: #2e7d32; --color-2: #1b5e20"></div>
+          <div class="mock-emblem">
+            <i class="fas fa-university"></i>
+          </div>
+          <h3 class="mock-title">CUET UG</h3>
+          <p class="mock-subtitle">Mathematics Domain Test</p>
+          <ul class="mock-features">
+            <li><i class="fas fa-check"></i> 30+ Domain Maths Tests</li>
+            <li><i class="fas fa-check"></i> Section A + B1/B2 coverage</li>
+            <li><i class="fas fa-check"></i> NTA Exam Interface</li>
+            <li><i class="fas fa-check"></i> Quick Formula Tricks</li>
+          </ul>
+          <a href="#" class="mock-btn" id="cuet-mock-btn">
+            Start Mock Test <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+
+        <!-- Olympiad -->
+        <div class="mock-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="mock-card-bg" style="--color-1: #6a1b9a; --color-2: #4a148c"></div>
+          <div class="mock-emblem">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3 class="mock-title">Maths Olympiad</h3>
+          <p class="mock-subtitle">IMO / RMO / KVPY Prep</p>
+          <ul class="mock-features">
+            <li><i class="fas fa-check"></i> Advanced Geometry & Algebra</li>
+            <li><i class="fas fa-check"></i> High-Level Concept Drills</li>
+            <li><i class="fas fa-check"></i> NTSE Maths Practice Sets</li>
+            <li><i class="fas fa-check"></i> Free Solved Olympiad PYQs</li>
+          </ul>
+          <a href="#" class="mock-btn" id="olympiad-mock-btn">
+            Start Mock Test <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DOWNLOADS SECTION ===== -->
+  <section class="section section-alt" id="downloads">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">📥 Downloads</div>
+        <h2 class="section-title">Free Mathematics Resources</h2>
+        <p class="section-subtitle">PDF notes, Mathematics formula sheets, high-yield practice sets — all free to download</p>
+      </div>
+
+      <div class="download-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="notes">Notes</button>
+        <button class="filter-btn" data-filter="formula">Formula Sheets</button>
+        <button class="filter-btn" data-filter="questions">Important Questions</button>
+        <button class="filter-btn" data-filter="revision">Revision</button>
+      </div>
+
+      <div class="download-grid" id="downloadGrid">
+        <div class="download-card" data-category="notes" data-aos="fade-up">
+          <div class="download-icon" style="background: linear-gradient(135deg, #1a73e8, #4285f4)">
+            <i class="fas fa-file-pdf"></i>
+          </div>
+          <div class="download-info">
+            <h4>Class 12 Maths Complete Notes</h4>
+            <p>Calculus, Vectors, Algebra & Probability chapters</p>
+            <div class="download-meta">
+              <span><i class="fas fa-file-pdf"></i> PDF</span>
+              <span><i class="fas fa-weight-hanging"></i> 15 MB</span>
+              <span><i class="fas fa-download"></i> 9.2K</span>
+            </div>
+          </div>
+          <button class="download-btn" id="dl-maths-notes">
+            <i class="fas fa-download"></i> Download
+          </button>
+        </div>
+
+        <div class="download-card" data-category="formula" data-aos="fade-up" data-aos-delay="50">
+          <div class="download-icon" style="background: linear-gradient(135deg, #e67e00, #ff9800)">
+            <i class="fas fa-superscript"></i>
+          </div>
+          <div class="download-info">
+            <h4>Maths Formula Handbook – Class 11 & 12</h4>
+            <p>Complete formula list – Calculus, Algebra, Trigonometry</p>
+            <div class="download-meta">
+              <span><i class="fas fa-file-pdf"></i> PDF</span>
+              <span><i class="fas fa-weight-hanging"></i> 5 MB</span>
+              <span><i class="fas fa-download"></i> 12K</span>
+            </div>
+          </div>
+          <button class="download-btn" id="dl-maths-formula">
+            <i class="fas fa-download"></i> Download
+          </button>
+        </div>
+
+        <div class="download-card" data-category="questions" data-aos="fade-up" data-aos-delay="100">
+          <div class="download-icon" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9)">
+            <i class="fas fa-question-circle"></i>
+          </div>
+          <div class="download-info">
+            <h4>Class 12 Maths Important Questions</h4>
+            <p>High-yield questions with board exam markings</p>
+            <div class="download-meta">
+              <span><i class="fas fa-file-pdf"></i> PDF</span>
+              <span><i class="fas fa-weight-hanging"></i> 6 MB</span>
+              <span><i class="fas fa-download"></i> 6.4K</span>
+            </div>
+          </div>
+          <button class="download-btn" id="dl-maths-questions">
+            <i class="fas fa-download"></i> Download
+          </button>
+        </div>
+
+        <div class="download-card" data-category="revision" data-aos="fade-up" data-aos-delay="150">
+          <div class="download-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c)">
+            <i class="fas fa-book-reader"></i>
+          </div>
+          <div class="download-info">
+            <h4>Last Minute Maths Revision Pack</h4>
+            <p>Quick revision notes for 1-day prep before exam</p>
+            <div class="download-meta">
+              <span><i class="fas fa-file-pdf"></i> PDF</span>
+              <span><i class="fas fa-weight-hanging"></i> 8 MB</span>
+              <span><i class="fas fa-download"></i> 7.5K</span>
+            </div>
+          </div>
+          <button class="download-btn" id="dl-revision-pack">
+            <i class="fas fa-download"></i> Download
+          </button>
+        </div>
+
+        <div class="download-card" data-category="questions" data-aos="fade-up" data-aos-delay="200">
+          <div class="download-icon" style="background: linear-gradient(135deg, #1a73e8, #34a853)">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <div class="download-info">
+            <h4>NDA Maths 5-Year Previous Papers</h4>
+            <p>Official questions with solved step-by-step key</p>
+            <div class="download-meta">
+              <span><i class="fas fa-file-pdf"></i> PDF</span>
+              <span><i class="fas fa-weight-hanging"></i> 12 MB</span>
+              <span><i class="fas fa-download"></i> 8.1K</span>
+            </div>
+          </div>
+          <button class="download-btn" id="dl-nda-pyq">
+            <i class="fas fa-download"></i> Download
+          </button>
+        </div>
+
+        <div class="download-card" data-category="revision" data-aos="fade-up" data-aos-delay="250">
+          <div class="download-icon" style="background: linear-gradient(135deg, #e67e00, #d4380d)">
+            <i class="fas fa-fighter-jet"></i>
+          </div>
+          <div class="download-info">
+            <h4>Air Force Maths Practice sets pack</h4>
+            <p>Technical Mathematics solved sets Agniveer pattern</p>
+            <div class="download-meta">
+              <span><i class="fas fa-file-pdf"></i> PDF</span>
+              <span><i class="fas fa-weight-hanging"></i> 10 MB</span>
+              <span><i class="fas fa-download"></i> 5.2K</span>
+            </div>
+          </div>
+          <button class="download-btn" id="dl-airforce-pack">
+            <i class="fas fa-download"></i> Download
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOK PURCHASE SECTION ===== -->
+  <section class="section" id="books">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">📖 Books</div>
+        <h2 class="section-title">Recommended Mathematics Books</h2>
+        <p class="section-subtitle">Handpicked mathematics reference books recommended by RBT WAALE SIR for top results</p>
+      </div>
+
+      <div class="books-grid">
+        <div class="book-card" data-aos="fade-up">
+          <div class="book-cover" style="background: linear-gradient(160deg, #1a73e8 0%, #0052cc 100%)">
+            <i class="fas fa-square-root-alt"></i>
+            <span class="book-class-badge">Class 11-12</span>
+          </div>
+          <div class="book-details">
+            <h4 class="book-title">RD Sharma – Mathematics</h4>
+            <p class="book-author">by R.D. Sharma</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(4.8/5)</span>
+            </div>
+            <p class="book-desc">Most popular maths book for CBSE boards and competitive exam preparation</p>
+            <div class="book-price">₹780 <span class="price-original">₹1050</span> <span class="price-discount">26% OFF</span></div>
+            <a href="#" class="btn btn-primary btn-sm" id="buy-rdsharma">
+              <i class="fas fa-shopping-cart"></i> Buy on Amazon
+            </a>
+          </div>
+        </div>
+
+        <div class="book-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="book-cover" style="background: linear-gradient(160deg, #e67e00 0%, #ff6f00 100%)">
+            <i class="fas fa-calculator"></i>
+            <span class="book-class-badge">JEE / NDA</span>
+          </div>
+          <div class="book-details">
+            <h4 class="book-title">Cengage Mathematics Series</h4>
+            <p class="book-author">by G. Tewani</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(4.9/5)</span>
+            </div>
+            <p class="book-desc">Ultimate advanced concepts & problem-solving sets for JEE & NDA Maths</p>
+            <div class="book-price">₹850 <span class="price-original">₹1100</span> <span class="price-discount">22% OFF</span></div>
+            <a href="#" class="btn btn-primary btn-sm" id="buy-cengage">
+              <i class="fas fa-shopping-cart"></i> Buy on Amazon
+            </a>
+          </div>
+        </div>
+
+        <div class="book-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="book-cover" style="background: linear-gradient(160deg, #8b5cf6 0%, #6d28d9 100%)">
+            <i class="fas fa-wave-square"></i>
+            <span class="book-class-badge">Advanced Maths</span>
+          </div>
+          <div class="book-details">
+            <h4 class="book-title">Problems in Calculus – I.A. Maron</h4>
+            <p class="book-author">by I.A. Maron</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(4.6/5)</span>
+            </div>
+            <p class="book-desc">Classic book for building deep conceptual understanding of single variable calculus</p>
+            <div class="book-price">₹180 <span class="price-original">₹250</span> <span class="price-discount">28% OFF</span></div>
+            <a href="#" class="btn btn-primary btn-sm" id="buy-iamaron">
+              <i class="fas fa-shopping-cart"></i> Buy on Amazon
+            </a>
+          </div>
+        </div>
+
+        <div class="book-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="book-cover" style="background: linear-gradient(160deg, #43e97b 0%, #1e8449 100%)">
+            <i class="fas fa-shield-alt"></i>
+            <span class="book-class-badge">NDA Prep</span>
+          </div>
+          <div class="book-details">
+            <h4 class="book-title">Pathfinder NDA/NA – Arihant</h4>
+            <p class="book-author">by Arihant Experts</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(4.6/5)</span>
+            </div>
+            <p class="book-desc">Complete guide for NDA exam with math section theory and chapter-wise mock questions</p>
+            <div class="book-price">₹490 <span class="price-original">₹650</span> <span class="price-discount">25% OFF</span></div>
+            <a href="#" class="btn btn-primary btn-sm" id="buy-nda-pathfinder">
+              <i class="fas fa-shopping-cart"></i> Buy on Amazon
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== YOUTUBE LECTURES SECTION ===== -->
+  <section class="yt-section" id="youtube-lectures" style="background: var(--bg-alt); padding: 80px 0;">
+    <div class="container">
+      <div class="yt-grid">
+        <div class="yt-info" data-aos="fade-right">
+          <div class="yt-channel-badge"><i class="fab fa-youtube"></i> YouTube Lectures</div>
+          <h2 class="yt-title">Learn Mathematics on YouTube</h2>
+          <p class="yt-desc">Subscribe to the official YouTube channel to get access to comprehensive video explanations, mock test breakdowns, shortcuts, and free daily classes directly by RBT WAALE SIR.</p>
+          <div class="yt-stats">
+            <div class="yt-stat">
+              <span class="yt-stat-num">50K+</span>
+              <span class="yt-stat-label">Subscribers</span>
+            </div>
+            <div style="width: 1px; height: 35px; background: var(--border);"></div>
+            <div class="yt-stat">
+              <span class="yt-stat-num">300+</span>
+              <span class="yt-stat-label">Lectures</span>
+            </div>
+            <div style="width: 1px; height: 35px; background: var(--border);"></div>
+            <div class="yt-stat">
+              <span class="yt-stat-num">1M+</span>
+              <span class="yt-stat-label">Total Views</span>
+            </div>
+          </div>
+          <a href="#" target="_blank" class="btn btn-youtube" id="ytSubscribeBtn">
+            <i class="fab fa-youtube"></i> Subscribe Now
+          </a>
+        </div>
+
+        <div class="yt-videos-grid" data-aos="fade-left">
+          <a href="#" class="yt-video-card">
+            <div class="yt-thumb">
+              <div class="yt-play-overlay"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="yt-video-info">
+              <h4 class="yt-video-title">Class 12 Calculus: Continuity & Differentiability One Shot Lecture</h4>
+              <div class="yt-video-meta">
+                <span><i class="fas fa-eye"></i> 25K views</span>
+                <span><i class="fas fa-clock"></i> 2 weeks ago</span>
+              </div>
+            </div>
+          </a>
+          <a href="#" class="yt-video-card">
+            <div class="yt-thumb">
+              <div class="yt-play-overlay"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="yt-video-info">
+              <h4 class="yt-video-title">How to Crack NDA Mathematics: Secrets and Important Scoring Topics</h4>
+              <div class="yt-video-meta">
+                <span><i class="fas fa-eye"></i> 45K views</span>
+                <span><i class="fas fa-clock"></i> 1 month ago</span>
+              </div>
+            </div>
+          </a>
+          <a href="#" class="yt-video-card">
+            <div class="yt-thumb">
+              <div class="yt-play-overlay"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="yt-video-info">
+              <h4 class="yt-video-title">Class 11 Trigonometry: Master Formulas and Concepts in 30 Minutes</h4>
+              <div class="yt-video-meta">
+                <span><i class="fas fa-eye"></i> 14K views</span>
+                <span><i class="fas fa-clock"></i> 10 days ago</span>
+              </div>
+            </div>
+          </a>
+          <a href="#" class="yt-video-card">
+            <div class="yt-thumb">
+              <div class="yt-play-overlay"><i class="fas fa-play"></i></div>
+            </div>
+            <div class="yt-video-info">
+              <h4 class="yt-video-title">CUET 2025 Mathematics Domain: Integration Shortcuts and Tricks</h4>
+              <div class="yt-video-meta">
+                <span><i class="fas fa-eye"></i> 18K views</span>
+                <span><i class="fas fa-clock"></i> 1 month ago</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-wrapper">
+        <div class="about-visual" data-aos="fade-right">
+          <div class="about-img-container">
+            <div class="about-img-placeholder">
+              <i class="fas fa-user-graduate"></i>
+            </div>
+            <div class="about-badge-card card-1">
+              <i class="fas fa-award" style="color:#e67e00"></i>
+              <div>
+                <strong>10+ Years</strong>
+                <small>Teaching Experience</small>
+              </div>
+            </div>
+            <div class="about-badge-card card-2">
+              <i class="fas fa-users" style="color:#1a73e8"></i>
+              <div>
+                <strong>10,000+</strong>
+                <small>Students Taught</small>
+              </div>
+            </div>
+            <div class="about-badge-card card-3">
+              <i class="fas fa-medal" style="color:#8b5cf6"></i>
+              <div>
+                <strong>98%</strong>
+                <small>Success Rate</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content" data-aos="fade-left">
+          <div class="section-badge">👨🏫 About</div>
+          <h2 class="section-title" style="text-align:left">About RBT WAALE SIR</h2>
+          <p class="about-desc">
+            Welcome! I'm RBT WAALE SIR — a passionate educator with over <strong>10 years of teaching experience</strong> specializing in Mathematics for Classes 11 & 12.
+          </p>
+          <p class="about-desc">
+            My mission is to make quality mathematics education accessible and simple for every student. Through this platform, I provide comprehensive chapter-wise math study materials, formulas, structured test series, and personalized guidance for board exams and competitive exams like <strong>NDA, Air Force, Navy, CUET, and Olympiad Mathematics</strong>.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Expert in CBSE, NCERT & Competitive Exam Patterns</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Chapter-wise notes created with deep conceptual clarity</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Regular mock tests with detailed performance analysis</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Personalized doubt clearing & mentoring sessions</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Free study resources for all students</span>
+            </div>
+          </div>
+
+          <div class="about-cta">
+            <a href="#contact" class="btn btn-primary"><i class="fas fa-envelope"></i> Get In Touch</a>
+            <a href="#downloads" class="btn btn-outline"><i class="fas fa-book-open"></i> Free Resources</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">⭐ Testimonials</div>
+        <h2 class="section-title">What Students Say</h2>
+        <p class="section-subtitle">Stories from students who achieved their dreams</p>
+      </div>
+
+      <div class="testimonial-slider" id="testimonialSlider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">"RBT WAALE SIR's notes are exceptional! The Mathematics formula sheets helped me score 95+ in boards. The NDA mock tests are exactly like the real exam. Highly recommended!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #1a73e8, #4285f4)">A</div>
+              <div>
+                <strong>Ankit Sharma</strong>
+                <small>NDA Qualified 2024 · Air Force Selected</small>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">"The chapter-wise study material is so well organized. I cleared my Class 12 boards with 94% and also cleared CUET for Delhi University. Thank you sir!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #e67e00, #ff9800)">P</div>
+              <div>
+                <strong>Priya Verma</strong>
+                <small>CUET Qualified · DU Student</small>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">"The MT/PT test papers are very similar to actual school tests. My grades improved drastically after following RBT WAALE SIR's study plan. Best free resource I found!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9)">R</div>
+              <div>
+                <strong>Rahul Gupta</strong>
+                <small>Class 12 · 92% in Boards</small>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">"Cleared Navy MR exam in my first attempt using this platform's mock tests and notes. The strategies shared are practical and result-oriented. Jai Hind!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #43e97b, #1e8449)">S</div>
+              <div>
+                <strong>Saurabh Singh</strong>
+                <small>Navy MR Selected 2024</small>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ SECTION ===== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">❓ FAQ</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Got questions? Find instant answers to the most common queries from fellow students.</p>
+      </div>
+      <div class="faq-wrapper">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span class="faq-q-text"><span class="faq-q-num">01</span> Are all the study materials and notes free?</span>
+            <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes! All chapter-wise notes, formula sheets, important questions, and sample papers listed on this platform are 100% free to view and download as PDF.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span class="faq-q-text"><span class="faq-q-num">02</span> Which competitive exams are covered under mock tests?</span>
+            <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We offer curated mock test prep links and practice sets for Air Force Agniveer (X/Y Groups), Indian Navy (MR/SSR), National Defence Academy (NDA), CUET (Common University Entrance Test), and school Olympiads (Math/Science).
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span class="faq-q-text"><span class="faq-q-num">03</span> How can I resolve my doubts directly with RBT WAALE SIR?</span>
+            <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              You can contact me by sending a message through the contact form, joining our active WhatsApp study groups, or emailing me directly at rbtwaaalesir@gmail.com. We also conduct occasional live doubt sessions.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span class="faq-q-text"><span class="faq-q-num">04</span> Are these notes based on the latest CBSE/NCERT syllabus?</span>
+            <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes, all the resources, chapter notes, and sample papers are strictly updated as per the latest CBSE pattern and standard NCERT guidelines.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOTICE BOARD & ANNOUNCEMENTS ===== -->
+  <section class="notice-section" id="notice-board">
+    <div class="container">
+      <div class="notice-grid">
+        <!-- Live Notices -->
+        <div class="notice-board">
+          <div class="notice-board-header">
+            <h3><i class="fas fa-bullhorn"></i> Important Notices & News</h3>
+            <span class="notice-live-dot"></span>
+          </div>
+          <div class="notice-list">
+            <div class="notice-item">
+              <span class="notice-dot" style="background:#ea4335;"></span>
+              <div class="notice-body">
+                <h4 class="notice-title">NDA (II) 2025 registration starts soon. Make sure your documents are ready!<span class="new-badge">NEW</span></h4>
+                <span class="notice-date">July 07, 2026</span>
+              </div>
+            </div>
+            <div class="notice-item">
+              <span class="notice-dot" style="background:#e67e00;"></span>
+              <div class="notice-body">
+                <h4 class="notice-title">Class 12 Maths Calculus revision batch schedule announced on YouTube channel.</h4>
+                <span class="notice-date">July 05, 2026</span>
+              </div>
+            </div>
+            <div class="notice-item">
+              <span class="notice-dot" style="background:#34a853;"></span>
+              <div class="notice-body">
+                <h4 class="notice-title">Sample papers for CUET 2025 domain subjects uploaded to the Downloads section.</h4>
+                <span class="notice-date">June 30, 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Study Tracker -->
+        <div class="notice-board">
+          <div class="notice-board-header">
+            <h3><i class="fas fa-tasks"></i> Maths Syllabus Completion Status</h3>
+          </div>
+          <div class="notice-list" style="padding: 1.25rem; display: flex; flex-direction: column; gap: 1.25rem;">
+            <div>
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.35rem;">
+                <strong style="color: var(--text);">Class 11 Mathematics Syllabus</strong>
+                <span style="color: var(--blue-600); font-weight:700;">95%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar-fill" data-width="95" style="background: linear-gradient(90deg, #4facfe, #00f2fe); width: 95%;"></div>
+              </div>
+            </div>
+            <div>
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.35rem;">
+                <strong style="color: var(--text);">Class 12 Mathematics Syllabus</strong>
+                <span style="color: var(--blue-600); font-weight:700;">80%</span>
+              </div>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar-fill" data-width="80" style="background: linear-gradient(90deg, #f093fb, #f5576c); width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">📞 Contact</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Have a question or need help? We're here for you!</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-card">
+            <div class="contact-icon" style="background: linear-gradient(135deg, #1a73e8, #4285f4)">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div>
+              <h4>Call / WhatsApp</h4>
+              <p>+91 XXXXX XXXXX</p>
+              <small>Mon–Sat, 9 AM – 7 PM</small>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon" style="background: linear-gradient(135deg, #e67e00, #ff9800)">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <h4>Email Us</h4>
+              <p>rbtwaaalesir@gmail.com</p>
+              <small>We reply within 24 hours</small>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9)">
+              <i class="fab fa-youtube"></i>
+            </div>
+            <div>
+              <h4>YouTube Channel</h4>
+              <p>RBT WAALE SIR</p>
+              <small>Subscribe for free lectures</small>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon" style="background: linear-gradient(135deg, #25d366, #128c7e)">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <div>
+              <h4>WhatsApp Group</h4>
+              <p>Join Study Group</p>
+              <small>5000+ students active</small>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-btn youtube" id="social-youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-btn whatsapp" id="social-whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="social-btn telegram" id="social-telegram" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+            <a href="#" class="social-btn instagram" id="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn facebook" id="social-facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper" data-aos="fade-left">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3 class="form-title">Send a Message</h3>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">Select a topic...</option>
+                <option value="study-material">Study Material Query</option>
+                <option value="mock-test">Mock Test Help</option>
+                <option value="downloads">Download Issue</option>
+                <option value="book">Book Purchase</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Type your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="contactSubmit">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! We'll reply within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <div class="brand-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div>
+                <span class="brand-name">RBT WAALE SIR</span>
+                <span class="brand-tagline">Your Path to Excellence</span>
+              </div>
+            </div>
+            <p class="footer-desc">Empowering students across India with premium mathematics study material, mock tests, and expert guidance for Class 11, 12, and competitive exams.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="YouTube" class="footer-social-btn"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="WhatsApp" class="footer-social-btn"><i class="fab fa-whatsapp"></i></a>
+              <a href="#" aria-label="Telegram" class="footer-social-btn"><i class="fab fa-telegram"></i></a>
+              <a href="#" aria-label="Instagram" class="footer-social-btn"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook" class="footer-social-btn"><i class="fab fa-facebook"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Mathematics</h4>
+            <ul>
+              <li><a href="#study-material">Class 11 Maths Notes</a></li>
+              <li><a href="#study-material">Class 12 Maths Notes</a></li>
+              <li><a href="#papers">Maths Sample Papers</a></li>
+              <li><a href="#papers">Maths NCERT Solutions</a></li>
+              <li><a href="#papers">Maths MT/PT Papers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Maths Prep</h4>
+            <ul>
+              <li><a href="#mock-tests">Air Force X Group Maths</a></li>
+              <li><a href="#mock-tests">Navy SSR/AA Maths</a></li>
+              <li><a href="#mock-tests">NDA Maths Exam</a></li>
+              <li><a href="#mock-tests">CUET Domain Maths</a></li>
+              <li><a href="#mock-tests">Olympiad Mathematics</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#downloads">Free Downloads</a></li>
+              <li><a href="#books">Buy Books</a></li>
+              <li><a href="#about">About Sir</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#testimonials">Student Reviews</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 RBT WAALE SIR. All rights reserved. Made with ❤️ for students across India.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ===== TOAST NOTIFICATION ===== -->
+  <div class="toast" id="toast">
+    <i class="fas fa-info-circle"></i>
+    <span id="toastMsg">Notification</span>
+  </div>
+
+  <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+  <div class="whatsapp-float">
+    <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- ===== COOKIE BANNER ===== -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-text">
+      We use cookies to improve your experience on our site. By continuing to use this website, you agree to our <a href="#">Cookie Policy</a>.
+    </div>
+    <div class="cookie-actions">
+      <button class="cookie-btn cookie-accept" id="cookieAccept">Accept</button>
+      <button class="cookie-btn cookie-decline" id="cookieDecline">Decline</button>
+    </div>
+  </div>
+
+  <!-- ===== MODAL OVERLAY ===== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">📄 Chapter Notes</h3>
+        <button class="modal-close" id="modalClose" aria-label="Close modal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="modalChips" style="display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap;"></div>
+        <div id="modalContent">
+          <!-- Dynamically populated -->
+        </div>
+        <div class="modal-actions" style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+          <button class="btn btn-primary btn-sm" id="modalDownloadBtn"><i class="fas fa-download"></i> Download Full PDF</button>
+          <button class="btn btn-outline btn-sm" onclick="closeModal()"><i class="fas fa-times"></i> Close Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+  <!-- Extended JS -->
+  <script src="js/extended.js"></script>
+</body>
+</html>
